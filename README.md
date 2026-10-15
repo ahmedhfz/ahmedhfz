@@ -19,6 +19,35 @@
 
 ---
 
+### Featured Project
+
+#### [RAG StepLab](https://github.com/ahmedhfz/rag-steplab) — Open-Source RAG Learning Lab
+An interactive learning lab that makes every step of a RAG pipeline visible on a real PDF.
+
+`Next.js 16` · `TypeScript` · `FastAPI` · `Docling` · `Modal` · `Supabase/PostgreSQL` · `pgvector` · `Google Gemini` · `Vercel`
+
+- **Pipeline:** Docling parsing with provenance → chunking strategies → embeddings → dense / keyword / hybrid retrieval with optional reranking → grounded answers with citations
+- **Evaluation:** Hit@K, Recall@K, MRR, and citation validity
+- **Engineering:** authentication, user-level resource isolation, CI, and production deployment
+
+<p>
+  <a href="https://rag-steplab.vercel.app">
+    <img src="https://img.shields.io/badge/Live_Demo-rag--steplab.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" />
+  </a>
+  <a href="https://github.com/ahmedhfz/rag-steplab">
+    <img src="https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Source code on GitHub" />
+  </a>
+  <a href="https://github.com/ahmedhfz/rag-steplab/blob/main/LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-3DA639?style=flat-square" alt="MIT License" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://rag-steplab.vercel.app">
+    <img src="https://raw.githubusercontent.com/ahmedhfz/rag-steplab/main/docs/images/playground-dark.png" alt="RAG StepLab playground showing hybrid retrieval settings, pipeline stage timings and a cited answer" width="760" />
+  </a>
+</p>
+
 ### About
 
 - Third-year **Software Engineering** student at Haliç University
@@ -27,17 +56,6 @@
 - Experience contributing to real production systems involving authentication, APIs, data pipelines, observability, and deployment workflows
 
 ### Selected Work
-
-#### RAG StepLab — RAG Engineering Lab · In Development
-An interactive environment for learning, building, and evaluating a real RAG pipeline step by step.
-
-`FastAPI` · `Docling` · `Supabase/PostgreSQL` · `pgvector` · `Gemini Embeddings` · `Hybrid Retrieval` · `Vercel`
-
-- PDF parsing and structured document extraction
-- Multiple chunking strategies with token-level metrics
-- Embedding provenance and reusable artifact pipelines
-- Hybrid keyword + vector retrieval
-- Authentication, user-level resource isolation, CI, and production deployment
 
 #### [Stroke Classification](https://github.com/ahmedhfz/Stroke-Classificatior) — Medical Imaging / Deep Learning
 CNN-based stroke classification work developed for the **2025 Teknofest Sağlıkta Yapay Zeka** competition.
@@ -68,7 +86,7 @@ One of my earliest machine-learning projects: a small application for estimating
 
 **AI / ML:** PyTorch, TensorFlow, Keras, LLM applications, RAG, embeddings, vector search  
 **Backend / Data:** Python, FastAPI, PostgreSQL, Supabase, pgvector  
-**Cloud / Infrastructure:** AWS, Vercel, CI/CD, serverless architecture  
+**Cloud / Infrastructure:** AWS, Vercel, Modal, CI/CD, serverless architecture  
 **Frontend:** TypeScript, React, Next.js
 
 ### Current Focus
