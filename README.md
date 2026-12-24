@@ -1,11 +1,16 @@
 <h1 align="center">Ahmad Al-Hafıdh</h1>
 
 <p align="center">
-  AI Product Engineer · Software Engineering Student
+  <b>AI Product Engineer · Software Engineering Student</b><br />
+  I build AI products end to end: RAG and LLM systems, backend, and cloud.
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ahmedhfz">LinkedIn</a> · <a href="mailto:ahmedhfz.dev@gmail.com">Email</a>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,postgres,typescript,react,nextjs,aws,docker" alt="Python, PyTorch, FastAPI, PostgreSQL, TypeScript, React, Next.js, AWS, Docker" />
 </p>
 
 ### Projects
