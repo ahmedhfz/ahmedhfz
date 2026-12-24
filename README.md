@@ -11,6 +11,8 @@
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,postgres,typescript,react,nextjs,aws,docker" alt="Python, PyTorch, FastAPI, PostgreSQL, TypeScript, React, Next.js, AWS, Docker" />
+  <img src="assets/claude.svg" height="48" alt="Claude" />
+  <img src="assets/codex.svg" height="48" alt="Codex" />
 </p>
 
 ### Projects
@@ -20,6 +22,13 @@
 - **[Stroke Classification](https://github.com/ahmedhfz/Stroke-Classificatior):** CNN-based stroke classification, 2025 Teknofest finalist
 
 ### GitHub Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg" />
+    <img src="assets/contributions-light.svg" alt="Contributions in the last year" />
+  </picture>
+</p>
 
 <p align="center">
   <img
