@@ -170,7 +170,7 @@
 <rect x="485" y="53" width="17" height="17" rx="3.5" fill="#1c2129"><title>2026-06-08: 0</title></rect>
 <rect x="485" y="74" width="17" height="17" rx="3.5" fill="#1a7a3b"><title>2026-06-09: 6</title></rect>
 <rect x="485" y="95" width="17" height="17" rx="3.5" fill="#1c2129"><title>2026-06-10: 0</title></rect>
-<rect x="485" y="116" width="17" height="17" rx="3.5" fill="#1a7a3b"><title>2026-06-11: 9</title></rect>
+<rect x="485" y="116" width="17" height="17" rx="3.5" fill="#1a7a3b"><title>2026-06-11: 7</title></rect>
 <rect x="485" y="137" width="17" height="17" rx="3.5" fill="#1a7a3b"><title>2026-06-12: 9</title></rect>
 <rect x="485" y="158" width="17" height="17" rx="3.5" fill="#1a7a3b"><title>2026-06-13: 6</title></rect>
 <rect x="506" y="32" width="17" height="17" rx="3.5" fill="#1a7a3b"><title>2026-06-14: 7</title></rect>
@@ -221,7 +221,7 @@
 <rect x="632" y="74" width="17" height="17" rx="3.5" fill="#2eb350"><title>2026-07-28: 16</title></rect>
 <rect x="632" y="95" width="17" height="17" rx="3.5" fill="#1c2129"><title>2026-07-29: 0</title></rect>
 <rect x="632" y="116" width="17" height="17" rx="3.5" fill="#2eb350"><title>2026-07-30: 16</title></rect>
-<rect x="632" y="137" width="17" height="17" rx="3.5" fill="#7ee79a"><title>2026-07-31: 24</title></rect>
+<rect x="632" y="137" width="17" height="17" rx="3.5" fill="#7ee79a"><title>2026-07-31: 22</title></rect>
 <rect x="632" y="158" width="17" height="17" rx="3.5" fill="#2eb350"><title>2026-08-01: 14</title></rect>
 <text x="653" y="18" fill="#9198a1" font-size="16" text-anchor="start" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Aug</text>
 <rect x="653" y="32" width="17" height="17" rx="3.5" fill="#2eb350"><title>2026-08-02: 10</title></rect>
@@ -375,7 +375,8 @@
 <rect x="1073" y="116" width="17" height="17" rx="3.5" fill="#7ee79a"><title>2026-12-24: 75</title></rect>
 <rect x="1073" y="137" width="17" height="17" rx="3.5" fill="#7ee79a"><title>2026-12-25: 42</title></rect>
 <rect x="1073" y="158" width="17" height="17" rx="3.5" fill="#7ee79a"><title>2026-12-26: 23</title></rect>
-<rect x="1094" y="32" width="17" height="17" rx="3.5" fill="#1c2129"><title>2026-12-27: 0</title></rect>
+<rect x="1094" y="32" width="17" height="17" rx="3.5" fill="#7ee79a"><title>2026-12-27: 21</title></rect>
+<rect x="1094" y="53" width="17" height="17" rx="3.5" fill="#1a7a3b"><title>2026-12-28: 9</title></rect>
 <text x="956" y="202" fill="#9198a1" font-size="16" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Less</text>
 <rect x="962" y="188" width="17" height="17" rx="3.5" fill="#1c2129"></rect>
 <rect x="983" y="188" width="17" height="17" rx="3.5" fill="#0f4c26"></rect>
